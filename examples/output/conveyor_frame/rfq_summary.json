@@ -1,0 +1,596 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "families": [
+    {
+      "profile": "L 50x50x5",
+      "material": "S235JR",
+      "method": "ffd",
+      "bars": [
+        {
+          "cuts": [
+            {
+              "part": "A01",
+              "mm": 1550.0,
+              "line": 14
+            },
+            {
+              "part": "A01",
+              "mm": 1550.0,
+              "line": 14
+            },
+            {
+              "part": "A02",
+              "mm": 1210.0,
+              "line": 15
+            },
+            {
+              "part": "A02",
+              "mm": 1210.0,
+              "line": 15
+            }
+          ],
+          "tail_mm": 448.0,
+          "reuse": false
+        },
+        {
+          "cuts": [
+            {
+              "part": "A03",
+              "mm": 1030.0,
+              "line": 16
+            },
+            {
+              "part": "A03",
+              "mm": 1030.0,
+              "line": 16
+            },
+            {
+              "part": "A04",
+              "mm": 820.0,
+              "line": 17
+            },
+            {
+              "part": "A04",
+              "mm": 820.0,
+              "line": 17
+            },
+            {
+              "part": "A05",
+              "mm": 650.0,
+              "line": 18
+            },
+            {
+              "part": "A05",
+              "mm": 650.0,
+              "line": 18
+            },
+            {
+              "part": "A05",
+              "mm": 650.0,
+              "line": 18
+            }
+          ],
+          "tail_mm": 309.0,
+          "reuse": false
+        },
+        {
+          "cuts": [
+            {
+              "part": "A05",
+              "mm": 650.0,
+              "line": 18
+            },
+            {
+              "part": "A06",
+              "mm": 520.0,
+              "line": 19
+            },
+            {
+              "part": "A06",
+              "mm": 520.0,
+              "line": 19
+            }
+          ],
+          "tail_mm": 4281.0,
+          "reuse": true
+        }
+      ],
+      "count": 3,
+      "cut_mm": 12860.0,
+      "kerf_mm": 42.0,
+      "trim_mm": 60.0,
+      "reusable_mm": 4281.0,
+      "scrap_mm": 757.0,
+      "gross_kg": 67.86,
+      "net_kg": 48.4822,
+      "cost_eur": 81.432,
+      "stock_mm": 18000.0,
+      "cut_pct": 71.44444444444444,
+      "reusable_pct": 23.783333333333335,
+      "scrap_pct": 4.205555555555556,
+      "kerf_pct": 0.23333333333333334,
+      "trim_pct": 0.3333333333333333
+    },
+    {
+      "profile": "RHS 80x40x3",
+      "material": "S235JR",
+      "method": "ffd",
+      "bars": [
+        {
+          "cuts": [
+            {
+              "part": "R01",
+              "mm": 3850.0,
+              "line": 8
+            },
+            {
+              "part": "R04",
+              "mm": 1420.0,
+              "line": 11
+            }
+          ],
+          "tail_mm": 704.0,
+          "reuse": true
+        },
+        {
+          "cuts": [
+            {
+              "part": "R01",
+              "mm": 3850.0,
+              "line": 8
+            },
+            {
+              "part": "R04",
+              "mm": 1420.0,
+              "line": 11
+            }
+          ],
+          "tail_mm": 704.0,
+          "reuse": true
+        },
+        {
+          "cuts": [
+            {
+              "part": "R02",
+              "mm": 3010.0,
+              "line": 9
+            },
+            {
+              "part": "R03",
+              "mm": 2240.0,
+              "line": 10
+            }
+          ],
+          "tail_mm": 724.0,
+          "reuse": true
+        },
+        {
+          "cuts": [
+            {
+              "part": "R02",
+              "mm": 3010.0,
+              "line": 9
+            },
+            {
+              "part": "R03",
+              "mm": 2240.0,
+              "line": 10
+            }
+          ],
+          "tail_mm": 724.0,
+          "reuse": true
+        },
+        {
+          "cuts": [
+            {
+              "part": "R05",
+              "mm": 930.0,
+              "line": 12
+            },
+            {
+              "part": "R05",
+              "mm": 930.0,
+              "line": 12
+            },
+            {
+              "part": "R05",
+              "mm": 930.0,
+              "line": 12
+            },
+            {
+              "part": "R05",
+              "mm": 930.0,
+              "line": 12
+            },
+            {
+              "part": "R06",
+              "mm": 750.0,
+              "line": 13
+            },
+            {
+              "part": "R06",
+              "mm": 750.0,
+              "line": 13
+            }
+          ],
+          "tail_mm": 742.0,
+          "reuse": true
+        }
+      ],
+      "count": 5,
+      "cut_mm": 26260.0,
+      "kerf_mm": 42.0,
+      "trim_mm": 100.0,
+      "reusable_mm": 3598.0,
+      "scrap_mm": 0,
+      "gross_kg": 155.7,
+      "net_kg": 136.2894,
+      "cost_eur": 186.84,
+      "stock_mm": 30000.0,
+      "cut_pct": 87.53333333333333,
+      "reusable_pct": 11.993333333333334,
+      "scrap_pct": 0.0,
+      "kerf_pct": 0.14,
+      "trim_pct": 0.3333333333333333
+    },
+    {
+      "profile": "SHS 60x60x4",
+      "material": "S235JR",
+      "method": "ffd",
+      "bars": [
+        {
+          "cuts": [
+            {
+              "part": "S01",
+              "mm": 2010.0,
+              "line": 2
+            },
+            {
+              "part": "S01",
+              "mm": 2010.0,
+              "line": 2
+            },
+            {
+              "part": "S02",
+              "mm": 1760.0,
+              "line": 3
+            }
+          ],
+          "tail_mm": 191.0,
+          "reuse": false
+        },
+        {
+          "cuts": [
+            {
+              "part": "S02",
+              "mm": 1760.0,
+              "line": 3
+            },
+            {
+              "part": "S03",
+              "mm": 1520.0,
+              "line": 4
+            },
+            {
+              "part": "S03",
+              "mm": 1520.0,
+              "line": 4
+            },
+            {
+              "part": "S05",
+              "mm": 890.0,
+              "line": 6
+            }
+          ],
+          "tail_mm": 278.0,
+          "reuse": false
+        },
+        {
+          "cuts": [
+            {
+              "part": "S04",
+              "mm": 1240.0,
+              "line": 5
+            },
+            {
+              "part": "S04",
+              "mm": 1240.0,
+              "line": 5
+            },
+            {
+              "part": "S05",
+              "mm": 890.0,
+              "line": 6
+            },
+            {
+              "part": "S05",
+              "mm": 890.0,
+              "line": 6
+            },
+            {
+              "part": "S05",
+              "mm": 890.0,
+              "line": 6
+            },
+            {
+              "part": "S06",
+              "mm": 610.0,
+              "line": 7
+            }
+          ],
+          "tail_mm": 202.0,
+          "reuse": false
+        },
+        {
+          "cuts": [
+            {
+              "part": "S06",
+              "mm": 610.0,
+              "line": 7
+            }
+          ],
+          "tail_mm": 5367.0,
+          "reuse": true
+        }
+      ],
+      "count": 4,
+      "cut_mm": 17840.0,
+      "kerf_mm": 42.0,
+      "trim_mm": 80.0,
+      "reusable_mm": 5367.0,
+      "scrap_mm": 671.0,
+      "gross_kg": 163.68,
+      "net_kg": 121.6688,
+      "cost_eur": 196.416,
+      "stock_mm": 24000.0,
+      "cut_pct": 74.33333333333333,
+      "reusable_pct": 22.3625,
+      "scrap_pct": 2.7958333333333334,
+      "kerf_pct": 0.175,
+      "trim_pct": 0.3333333333333333
+    }
+  ],
+  "stock_mm": 6000.0,
+  "kerf_mm": 3.0,
+  "trim_mm": 20.0,
+  "minimum_mm": 500.0,
+  "reference_eur_kg": {
+    "S235JR": 1.2
+  },
+  "rows": [
+    {
+      "ItemNo": "1",
+      "PartNo": "S01",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "2010",
+      "Qty": "2",
+      "UnitMass_kg": "13.7082",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 2
+    },
+    {
+      "ItemNo": "2",
+      "PartNo": "S02",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "1760",
+      "Qty": "2",
+      "UnitMass_kg": "12.0032",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 3
+    },
+    {
+      "ItemNo": "3",
+      "PartNo": "S03",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "1520",
+      "Qty": "2",
+      "UnitMass_kg": "10.3664",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 4
+    },
+    {
+      "ItemNo": "4",
+      "PartNo": "S04",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "1240",
+      "Qty": "2",
+      "UnitMass_kg": "8.4568",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 5
+    },
+    {
+      "ItemNo": "5",
+      "PartNo": "S05",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "890",
+      "Qty": "4",
+      "UnitMass_kg": "6.0698",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 6
+    },
+    {
+      "ItemNo": "6",
+      "PartNo": "S06",
+      "Profile": "SHS 60x60x4",
+      "Material": "S235JR",
+      "Length_mm": "610",
+      "Qty": "2",
+      "UnitMass_kg": "4.1602",
+      "Angle1_deg": "45",
+      "Angle2_deg": "45",
+      "line": 7
+    },
+    {
+      "ItemNo": "7",
+      "PartNo": "R01",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "3850",
+      "Qty": "2",
+      "UnitMass_kg": "19.9815",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 8
+    },
+    {
+      "ItemNo": "8",
+      "PartNo": "R02",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "3010",
+      "Qty": "2",
+      "UnitMass_kg": "15.6219",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 9
+    },
+    {
+      "ItemNo": "9",
+      "PartNo": "R03",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "2240",
+      "Qty": "2",
+      "UnitMass_kg": "11.6256",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 10
+    },
+    {
+      "ItemNo": "10",
+      "PartNo": "R04",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "1420",
+      "Qty": "2",
+      "UnitMass_kg": "7.3698",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 11
+    },
+    {
+      "ItemNo": "11",
+      "PartNo": "R05",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "930",
+      "Qty": "4",
+      "UnitMass_kg": "4.8267",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 12
+    },
+    {
+      "ItemNo": "12",
+      "PartNo": "R06",
+      "Profile": "RHS 80x40x3",
+      "Material": "S235JR",
+      "Length_mm": "750",
+      "Qty": "2",
+      "UnitMass_kg": "3.8925",
+      "Angle1_deg": "45",
+      "Angle2_deg": "45",
+      "line": 13
+    },
+    {
+      "ItemNo": "13",
+      "PartNo": "A01",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "1550",
+      "Qty": "2",
+      "UnitMass_kg": "5.8435",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 14
+    },
+    {
+      "ItemNo": "14",
+      "PartNo": "A02",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "1210",
+      "Qty": "2",
+      "UnitMass_kg": "4.5617",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 15
+    },
+    {
+      "ItemNo": "15",
+      "PartNo": "A03",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "1030",
+      "Qty": "2",
+      "UnitMass_kg": "3.8831",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 16
+    },
+    {
+      "ItemNo": "16",
+      "PartNo": "A04",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "820",
+      "Qty": "2",
+      "UnitMass_kg": "3.0914",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 17
+    },
+    {
+      "ItemNo": "17",
+      "PartNo": "A05",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "650",
+      "Qty": "4",
+      "UnitMass_kg": "2.4505",
+      "Angle1_deg": "0",
+      "Angle2_deg": "0",
+      "line": 18
+    },
+    {
+      "ItemNo": "18",
+      "PartNo": "A06",
+      "Profile": "L 50x50x5",
+      "Material": "S235JR",
+      "Length_mm": "520",
+      "Qty": "2",
+      "UnitMass_kg": "1.9604",
+      "Angle1_deg": "45",
+      "Angle2_deg": "45",
+      "line": 19
+    }
+  ],
+  "totals": {
+    "count": 12,
+    "cut_mm": 56960.0,
+    "kerf_mm": 126.0,
+    "trim_mm": 240.0,
+    "reusable_mm": 13246.0,
+    "scrap_mm": 1428.0,
+    "gross_kg": 387.24,
+    "net_kg": 306.4404,
+    "cost_eur": 464.688,
+    "stock_mm": 72000.0,
+    "cut_pct": 79.11111111111111,
+    "reusable_pct": 18.397222222222222,
+    "scrap_pct": 1.9833333333333334,
+    "kerf_pct": 0.175,
+    "trim_pct": 0.3333333333333333
+  }
+}
