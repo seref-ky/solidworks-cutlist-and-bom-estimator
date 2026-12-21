@@ -1,0 +1,4 @@
+﻿ItemNo,PartNo,Profile,Material,Length_mm,Qty,UnitMass_kg,Angle1_deg,Angle2_deg
+1,B1,IPE 100,S235JR,6250,1,50,0,0
+2,B2,IPE 100,,800,1,6,0,0
+3,B3,IPE 100,S235JR,800,0,6,0,0
