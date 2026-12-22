@@ -15,3 +15,6 @@ packages = ["sw_cutlist"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "hypothesis>=6"]
